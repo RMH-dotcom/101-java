@@ -17,7 +17,7 @@ class GaussPrime {
         boolean hasNourish = false;
 
         // Gauss Abilities (class methods)
-        void useMachRush() { // Ability 1
+        private void useMachRush() { // Ability 1
                 if (energy >= 25) {
                         System.out.println("Ability cast: Mach Rush");
                         energy -= 25;
@@ -26,7 +26,7 @@ class GaussPrime {
                 }
         }
 
-        void useKineticPlating() { // Ability 2
+        private void useKineticPlating() { // Ability 2
                 if (energy >= 50) {
                         System.out.println("Ability cast: Kinetic Plating");
                         energy -= 50;
@@ -35,7 +35,7 @@ class GaussPrime {
                 }
         }
 
-        void useThermalSunder() { // Ability 3
+        private void useThermalSunder() { // Ability 3
                 if (energy >= 50) {
                         System.out.println("Ability cast: Thermal Sunder");
                         energy -= 50;
@@ -44,7 +44,7 @@ class GaussPrime {
                 }
         }
 
-        void useRedline() { // Ability 4
+        private void useRedline() { // Ability 4
                 if (energy >= 100) {
                         System.out.println("Ability cast: Redline");
                         energy -= 100;
@@ -106,7 +106,7 @@ class GaussPrime {
                 System.out.println("Took damage! Remaining - Health: " + health + ", Shields: " + shields);
         }
 
-        // Method to heal and restore shields
+        // Method to heal and restore shields.
         public void heal(int healingAmount) {
                 health += healingAmount;
                 System.out.println("Current health: " + health);
