@@ -1,4 +1,4 @@
-// Gauss Prime 
+// Gauss Prime. 
 
 import com.sun.tools.javac.comp.Check;
 
@@ -106,7 +106,7 @@ class GaussPrime {
                 System.out.println("Took damage! Remaining - Health: " + health + ", Shields: " + shields);
         }
 
-        // Method to heal and restore shields.
+        // Method to heal and restore shields
         public void heal(int healingAmount) {
                 health += healingAmount;
                 System.out.println("Current health: " + health);
