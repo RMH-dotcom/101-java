@@ -1,4 +1,4 @@
-// Gauss Prime. 
+// Gauss Prime
 
 import com.sun.tools.javac.comp.Check;
 
@@ -117,4 +117,9 @@ class GaussPrime {
                 sysout("Current shields: " + shields);
         }
 
+        // Current build. This category analyses the current equiped mods, and how their
+        // atributes influence the base stats of the frame.
+        // Config A: Deathrash
+        public void configA() {
+        }
 }
